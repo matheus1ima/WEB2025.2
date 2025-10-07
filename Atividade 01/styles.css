@@ -5,24 +5,84 @@ body {
   color: #222;
 }
 
-.container { max-width: 900px; margin: 0 auto; }
-h1 { margin: 0 0 10px; }
-.muted { color: #666; margin: 0 0 16px; }
+.container { 
+  max-width: 900px; 
+  margin: 0 auto; }
 
-.grid { background: #fff; border: 1px solid #ddd; padding: 12px; }
-label { display: block; margin-bottom: 10px; }
-input[type="text"] { width: 100%; padding: 8px; border: 1px solid #ccc; }
+h1 { 
+  margin: 0 0 10px; 
+}
 
-.buttons { display: flex; gap: 8px; margin-top: 8px; }
-button { padding: 8px 12px; border: 1px solid #333; background: #333; color: #fff; cursor: pointer; }
-button.secondary { background: #fff; color: #333; }
+.muted { 
+  color: #666; 
+  margin: 0 0 16px; 
+}
 
-.table-wrap { margin-top: 16px; background: #fff; border: 1px solid #ddd; }
-table { width: 100%; border-collapse: collapse; }
-th, td { padding: 8px; border-bottom: 1px solid #eee; text-align: left; }
-thead th { background: #f2f2f2; }
+.grid { 
+  background: #fff; 
+  border: 1px solid #ddd; 
+  padding: 12px; 
+}
 
-.aprovado { background: #eaf7ea; }
-.reprovado { background: #fdeaea; }
+label { 
+  display: block; 
+  margin-bottom: 10px; 
+}
 
-.empty { text-align: center; color: #666; }
+input[type="text"] { 
+  width: 100%; 
+  padding: 8px; 
+  border: 1px solid #ccc; }
+
+.buttons { 
+  display: flex; 
+  gap: 8px; 
+  margin-top: 8px; 
+}
+
+button { 
+  padding: 8px 12px; 
+  border: 1px solid #333; 
+  background: #333; 
+  color: #fff; 
+  cursor: pointer; 
+}
+
+button.secondary { 
+  background: #fff; 
+  color: #333; 
+}
+
+.table-wrap { 
+  margin-top: 16px; 
+  background: #fff; 
+  border: 1px solid #ddd; 
+}
+
+table { 
+  width: 100%; 
+  border-collapse: collapse; 
+}
+
+th, td { 
+  padding: 8px; 
+  border-bottom: 1px solid #eee; 
+  text-align: left; 
+}
+
+thead th { 
+  background: #f2f2f2; 
+}
+
+.aprovado { 
+  background: #eaf7ea; 
+}
+
+.reprovado { 
+  background: #fdeaea; 
+}
+
+.empty { 
+  text-align: center; 
+  color: #666; 
+}
